@@ -1,0 +1,3 @@
+C:\Users\Ryan's PC\OneDrive\Documents\IOT 2025-2027\IOT1001 - Programming\Applied Activity 5\RPG_Treasures\bin\Release\net9.0\win-x86\publish\RPG_Treasures.pdb
+C:\Users\Ryan's PC\OneDrive\Documents\IOT 2025-2027\IOT1001 - Programming\Applied Activity 5\RPG_Treasures\bin\Release\net9.0\win-x86\publish\Music\README.txt
+C:\Users\Ryan's PC\OneDrive\Documents\IOT 2025-2027\IOT1001 - Programming\Applied Activity 5\RPG_Treasures\bin\Release\net9.0\win-x86\publish\RPG_Treasures.exe

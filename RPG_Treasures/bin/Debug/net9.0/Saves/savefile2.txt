@@ -1,0 +1,21 @@
+Ryan Spencer 2
+Ryan
+39
+0
+False
+True
+False
+True
+False
+False
+True
+False
+2
+Torch
+Sword
+null
+7
+5
+3
+2
+1

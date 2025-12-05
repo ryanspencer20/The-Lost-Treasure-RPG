@@ -1,0 +1,57 @@
+C:\Users\ryan_\OneDrive\Documents\IOT 2025-2027\IOT1001 - Programming\Applied Activity 5\RPG_Treasures\bin\Debug\net9.0\Music\game.mp3
+C:\Users\ryan_\OneDrive\Documents\IOT 2025-2027\IOT1001 - Programming\Applied Activity 5\RPG_Treasures\bin\Debug\net9.0\Music\menu.mp3
+C:\Users\ryan_\OneDrive\Documents\IOT 2025-2027\IOT1001 - Programming\Applied Activity 5\RPG_Treasures\bin\Debug\net9.0\Music\README.txt
+C:\Users\ryan_\OneDrive\Documents\IOT 2025-2027\IOT1001 - Programming\Applied Activity 5\RPG_Treasures\bin\Debug\net9.0\Music\victory.mp3
+C:\Users\ryan_\OneDrive\Documents\IOT 2025-2027\IOT1001 - Programming\Applied Activity 5\RPG_Treasures\bin\Debug\net9.0\RPG_Treasures.exe
+C:\Users\ryan_\OneDrive\Documents\IOT 2025-2027\IOT1001 - Programming\Applied Activity 5\RPG_Treasures\bin\Debug\net9.0\RPG_Treasures.deps.json
+C:\Users\ryan_\OneDrive\Documents\IOT 2025-2027\IOT1001 - Programming\Applied Activity 5\RPG_Treasures\bin\Debug\net9.0\RPG_Treasures.runtimeconfig.json
+C:\Users\ryan_\OneDrive\Documents\IOT 2025-2027\IOT1001 - Programming\Applied Activity 5\RPG_Treasures\bin\Debug\net9.0\RPG_Treasures.dll
+C:\Users\ryan_\OneDrive\Documents\IOT 2025-2027\IOT1001 - Programming\Applied Activity 5\RPG_Treasures\bin\Debug\net9.0\RPG_Treasures.pdb
+C:\Users\ryan_\OneDrive\Documents\IOT 2025-2027\IOT1001 - Programming\Applied Activity 5\RPG_Treasures\bin\Debug\net9.0\NAudio.dll
+C:\Users\ryan_\OneDrive\Documents\IOT 2025-2027\IOT1001 - Programming\Applied Activity 5\RPG_Treasures\bin\Debug\net9.0\NAudio.Asio.dll
+C:\Users\ryan_\OneDrive\Documents\IOT 2025-2027\IOT1001 - Programming\Applied Activity 5\RPG_Treasures\bin\Debug\net9.0\NAudio.Core.dll
+C:\Users\ryan_\OneDrive\Documents\IOT 2025-2027\IOT1001 - Programming\Applied Activity 5\RPG_Treasures\bin\Debug\net9.0\NAudio.Midi.dll
+C:\Users\ryan_\OneDrive\Documents\IOT 2025-2027\IOT1001 - Programming\Applied Activity 5\RPG_Treasures\bin\Debug\net9.0\NAudio.Wasapi.dll
+C:\Users\ryan_\OneDrive\Documents\IOT 2025-2027\IOT1001 - Programming\Applied Activity 5\RPG_Treasures\bin\Debug\net9.0\NAudio.WinMM.dll
+C:\Users\ryan_\OneDrive\Documents\IOT 2025-2027\IOT1001 - Programming\Applied Activity 5\RPG_Treasures\obj\Debug\net9.0\RPG_Treasures.csproj.AssemblyReference.cache
+C:\Users\ryan_\OneDrive\Documents\IOT 2025-2027\IOT1001 - Programming\Applied Activity 5\RPG_Treasures\obj\Debug\net9.0\RPG_Treasures.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ryan_\OneDrive\Documents\IOT 2025-2027\IOT1001 - Programming\Applied Activity 5\RPG_Treasures\obj\Debug\net9.0\RPG_Treasures.AssemblyInfoInputs.cache
+C:\Users\ryan_\OneDrive\Documents\IOT 2025-2027\IOT1001 - Programming\Applied Activity 5\RPG_Treasures\obj\Debug\net9.0\RPG_Treasures.AssemblyInfo.cs
+C:\Users\ryan_\OneDrive\Documents\IOT 2025-2027\IOT1001 - Programming\Applied Activity 5\RPG_Treasures\obj\Debug\net9.0\RPG_Treasures.csproj.CoreCompileInputs.cache
+C:\Users\ryan_\OneDrive\Documents\IOT 2025-2027\IOT1001 - Programming\Applied Activity 5\RPG_Treasures\obj\Debug\net9.0\RPG_Trea.ACD22990.Up2Date
+C:\Users\ryan_\OneDrive\Documents\IOT 2025-2027\IOT1001 - Programming\Applied Activity 5\RPG_Treasures\obj\Debug\net9.0\RPG_Treasures.dll
+C:\Users\ryan_\OneDrive\Documents\IOT 2025-2027\IOT1001 - Programming\Applied Activity 5\RPG_Treasures\obj\Debug\net9.0\refint\RPG_Treasures.dll
+C:\Users\ryan_\OneDrive\Documents\IOT 2025-2027\IOT1001 - Programming\Applied Activity 5\RPG_Treasures\obj\Debug\net9.0\RPG_Treasures.pdb
+C:\Users\ryan_\OneDrive\Documents\IOT 2025-2027\IOT1001 - Programming\Applied Activity 5\RPG_Treasures\obj\Debug\net9.0\RPG_Treasures.genruntimeconfig.cache
+C:\Users\ryan_\OneDrive\Documents\IOT 2025-2027\IOT1001 - Programming\Applied Activity 5\RPG_Treasures\obj\Debug\net9.0\ref\RPG_Treasures.dll
+C:\Users\ryan_\OneDrive\Documents\IOT 2025-2027\IOT1001 - Programming\Applied Activity 5\RPG_Treasures\bin\Debug\net9.0\Music\battle.wav
+C:\Users\ryan_\OneDrive\Documents\IOT 2025-2027\IOT1001 - Programming\Applied Activity 5\RPG_Treasures\bin\Debug\net9.0\Music\gameover.mp3
+C:\Users\Ryan's PC\OneDrive\Documents\IOT 2025-2027\IOT1001 - Programming\Applied Activity 5\RPG_Treasures\bin\Debug\net9.0\Music\battle.wav
+C:\Users\Ryan's PC\OneDrive\Documents\IOT 2025-2027\IOT1001 - Programming\Applied Activity 5\RPG_Treasures\bin\Debug\net9.0\Music\game.mp3
+C:\Users\Ryan's PC\OneDrive\Documents\IOT 2025-2027\IOT1001 - Programming\Applied Activity 5\RPG_Treasures\bin\Debug\net9.0\Music\gameover.mp3
+C:\Users\Ryan's PC\OneDrive\Documents\IOT 2025-2027\IOT1001 - Programming\Applied Activity 5\RPG_Treasures\bin\Debug\net9.0\Music\menu.mp3
+C:\Users\Ryan's PC\OneDrive\Documents\IOT 2025-2027\IOT1001 - Programming\Applied Activity 5\RPG_Treasures\bin\Debug\net9.0\Music\README.txt
+C:\Users\Ryan's PC\OneDrive\Documents\IOT 2025-2027\IOT1001 - Programming\Applied Activity 5\RPG_Treasures\bin\Debug\net9.0\Music\victory.mp3
+C:\Users\Ryan's PC\OneDrive\Documents\IOT 2025-2027\IOT1001 - Programming\Applied Activity 5\RPG_Treasures\bin\Debug\net9.0\RPG_Treasures.exe
+C:\Users\Ryan's PC\OneDrive\Documents\IOT 2025-2027\IOT1001 - Programming\Applied Activity 5\RPG_Treasures\bin\Debug\net9.0\RPG_Treasures.deps.json
+C:\Users\Ryan's PC\OneDrive\Documents\IOT 2025-2027\IOT1001 - Programming\Applied Activity 5\RPG_Treasures\bin\Debug\net9.0\RPG_Treasures.runtimeconfig.json
+C:\Users\Ryan's PC\OneDrive\Documents\IOT 2025-2027\IOT1001 - Programming\Applied Activity 5\RPG_Treasures\bin\Debug\net9.0\RPG_Treasures.dll
+C:\Users\Ryan's PC\OneDrive\Documents\IOT 2025-2027\IOT1001 - Programming\Applied Activity 5\RPG_Treasures\bin\Debug\net9.0\RPG_Treasures.pdb
+C:\Users\Ryan's PC\OneDrive\Documents\IOT 2025-2027\IOT1001 - Programming\Applied Activity 5\RPG_Treasures\bin\Debug\net9.0\NAudio.dll
+C:\Users\Ryan's PC\OneDrive\Documents\IOT 2025-2027\IOT1001 - Programming\Applied Activity 5\RPG_Treasures\bin\Debug\net9.0\NAudio.Asio.dll
+C:\Users\Ryan's PC\OneDrive\Documents\IOT 2025-2027\IOT1001 - Programming\Applied Activity 5\RPG_Treasures\bin\Debug\net9.0\NAudio.Core.dll
+C:\Users\Ryan's PC\OneDrive\Documents\IOT 2025-2027\IOT1001 - Programming\Applied Activity 5\RPG_Treasures\bin\Debug\net9.0\NAudio.Midi.dll
+C:\Users\Ryan's PC\OneDrive\Documents\IOT 2025-2027\IOT1001 - Programming\Applied Activity 5\RPG_Treasures\bin\Debug\net9.0\NAudio.Wasapi.dll
+C:\Users\Ryan's PC\OneDrive\Documents\IOT 2025-2027\IOT1001 - Programming\Applied Activity 5\RPG_Treasures\bin\Debug\net9.0\NAudio.WinMM.dll
+C:\Users\Ryan's PC\OneDrive\Documents\IOT 2025-2027\IOT1001 - Programming\Applied Activity 5\RPG_Treasures\obj\Debug\net9.0\RPG_Treasures.csproj.AssemblyReference.cache
+C:\Users\Ryan's PC\OneDrive\Documents\IOT 2025-2027\IOT1001 - Programming\Applied Activity 5\RPG_Treasures\obj\Debug\net9.0\RPG_Treasures.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Ryan's PC\OneDrive\Documents\IOT 2025-2027\IOT1001 - Programming\Applied Activity 5\RPG_Treasures\obj\Debug\net9.0\RPG_Treasures.AssemblyInfoInputs.cache
+C:\Users\Ryan's PC\OneDrive\Documents\IOT 2025-2027\IOT1001 - Programming\Applied Activity 5\RPG_Treasures\obj\Debug\net9.0\RPG_Treasures.AssemblyInfo.cs
+C:\Users\Ryan's PC\OneDrive\Documents\IOT 2025-2027\IOT1001 - Programming\Applied Activity 5\RPG_Treasures\obj\Debug\net9.0\RPG_Treasures.csproj.CoreCompileInputs.cache
+C:\Users\Ryan's PC\OneDrive\Documents\IOT 2025-2027\IOT1001 - Programming\Applied Activity 5\RPG_Treasures\obj\Debug\net9.0\RPG_Trea.ACD22990.Up2Date
+C:\Users\Ryan's PC\OneDrive\Documents\IOT 2025-2027\IOT1001 - Programming\Applied Activity 5\RPG_Treasures\obj\Debug\net9.0\RPG_Treasures.dll
+C:\Users\Ryan's PC\OneDrive\Documents\IOT 2025-2027\IOT1001 - Programming\Applied Activity 5\RPG_Treasures\obj\Debug\net9.0\refint\RPG_Treasures.dll
+C:\Users\Ryan's PC\OneDrive\Documents\IOT 2025-2027\IOT1001 - Programming\Applied Activity 5\RPG_Treasures\obj\Debug\net9.0\RPG_Treasures.pdb
+C:\Users\Ryan's PC\OneDrive\Documents\IOT 2025-2027\IOT1001 - Programming\Applied Activity 5\RPG_Treasures\obj\Debug\net9.0\RPG_Treasures.genruntimeconfig.cache
+C:\Users\Ryan's PC\OneDrive\Documents\IOT 2025-2027\IOT1001 - Programming\Applied Activity 5\RPG_Treasures\obj\Debug\net9.0\ref\RPG_Treasures.dll
+C:\Users\ryan_\OneDrive\Documents\IOT 2025-2027\IOT1001 - Programming\Applied Activity 5\RPG_Treasures\obj\Debug\net9.0\RPG_Treasures.sourcelink.json

@@ -1,0 +1,8 @@
+C:\Users\Ryan's PC\OneDrive\Documents\IOT 2025-2027\IOT1001 - Programming\Applied Activity 5\RPG_Treasures\bin\Release\net9.0\win-x64\publish\RPG_Treasures.pdb
+C:\Users\Ryan's PC\OneDrive\Documents\IOT 2025-2027\IOT1001 - Programming\Applied Activity 5\RPG_Treasures\bin\Release\net9.0\win-x64\publish\Music\battle.wav
+C:\Users\Ryan's PC\OneDrive\Documents\IOT 2025-2027\IOT1001 - Programming\Applied Activity 5\RPG_Treasures\bin\Release\net9.0\win-x64\publish\Music\game.mp3
+C:\Users\Ryan's PC\OneDrive\Documents\IOT 2025-2027\IOT1001 - Programming\Applied Activity 5\RPG_Treasures\bin\Release\net9.0\win-x64\publish\Music\gameover.mp3
+C:\Users\Ryan's PC\OneDrive\Documents\IOT 2025-2027\IOT1001 - Programming\Applied Activity 5\RPG_Treasures\bin\Release\net9.0\win-x64\publish\Music\menu.mp3
+C:\Users\Ryan's PC\OneDrive\Documents\IOT 2025-2027\IOT1001 - Programming\Applied Activity 5\RPG_Treasures\bin\Release\net9.0\win-x64\publish\Music\README.txt
+C:\Users\Ryan's PC\OneDrive\Documents\IOT 2025-2027\IOT1001 - Programming\Applied Activity 5\RPG_Treasures\bin\Release\net9.0\win-x64\publish\Music\victory.mp3
+C:\Users\Ryan's PC\OneDrive\Documents\IOT 2025-2027\IOT1001 - Programming\Applied Activity 5\RPG_Treasures\bin\Release\net9.0\win-x64\publish\RPG_Treasures.exe
